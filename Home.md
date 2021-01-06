@@ -31,3 +31,5 @@ FE: Navigator 적용하는 방법.
 3. 스크린 분류 및 컴포넌트 연결
 
 BE: 회원 가입 기능 방법 || DB에 저장돼있는 자료를 Front로 넘겨주는 방법
+1. Postman 설치
+2. RestController, Mapping Annotation 숙지
