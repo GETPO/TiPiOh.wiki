@@ -33,3 +33,10 @@ FE: Navigator 적용하는 방법.
 BE: 회원 가입 기능 방법 || DB에 저장돼있는 자료를 Front로 넘겨주는 방법
 1. Postman 설치
 2. RestController, Mapping Annotation 숙지
+
+### <4일차>
+
+1. Firebase SDK 연동
+2. Firebase에 CRUD 또는 이미지 업로드 해보기
+3. React-Native Tab Navigator 구현
+4. React-Native 회원가입
