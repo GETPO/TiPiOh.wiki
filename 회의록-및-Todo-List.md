@@ -40,3 +40,8 @@ BE: 회원 가입 기능 방법 || DB에 저장돼있는 자료를 Front로 넘�
 2. Firebase에 CRUD 또는 이미지 업로드 해보기
 3. React-Native Tab Navigator 구현
 4. React-Native 회원가입
+
+### <5일차>
+
+1. Frontend - Backend 통신 확인해 보기
+2. Reac-Native 프로필 스크린 꾸며보기
