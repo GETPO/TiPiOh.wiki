@@ -47,3 +47,7 @@ BE: 회원 가입 기능 방법 || DB에 저장돼있는 자료를 Front로 넘�
 2. React-Native Home 스크린 꾸며보기
 - Feed, cardView
 - Firebase(Oauth)
+
+### <6일차>
+1. FE, BE 개인 공부
+2. 인강 및 책 위주로 각자 필요한 부분 찾아보기
