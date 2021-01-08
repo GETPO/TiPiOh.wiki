@@ -45,5 +45,5 @@ BE: 회원 가입 기능 방법 || DB에 저장돼있는 자료를 Front로 넘�
 
 1. Frontend - Backend 통신 확인해 보기
 2. React-Native Home 스크린 꾸며보기
-  - Feed, cardView
-  - Firebase(Oauth)
+  2.1 Feed, cardView
+  2.2 Firebase(Oauth)
