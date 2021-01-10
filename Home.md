@@ -1,3 +1,4 @@
+회의록 및 Todo List
 ### <1일차>
 FrameWorks
 FE: React Native
