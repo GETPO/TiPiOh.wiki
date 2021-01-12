@@ -56,3 +56,12 @@ BE: 회원 가입 기능 방법 || DB에 저장돼있는 자료를 Front로 넘�
 ### <7일차>
 1. *RN - Firebase OAuth 연동*
 2. Spring Boot - MongoDB 연동
+
+### <8일차>
+1. BE => Firebase
+2. (인제)React 공부
+3. FE: 회원가입 및 관리 기능
+
+### <9일차>
+1. Redux 공부
+2. UI Tool 선정
