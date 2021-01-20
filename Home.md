@@ -78,3 +78,9 @@ BE: 회원 가입 기능 방법 || DB에 저장돼있는 자료를 Front로 넘�
 1. Loading 구현
 2. select option 정하기
 3. Feed 구성
+
+### <16일차>
+1. Google Map SDK
+2. post 시간 추가
+3. comment 렌더링 및 UI 재구성
+4. 프로필 UI 재구성
